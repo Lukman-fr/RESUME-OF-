@@ -1,0 +1,73 @@
+documentclass[11pt, a4paper, english]{moderncv}
+
+% Configuration of the moderncv class
+\moderncvstyle{classic} % Classic, professional style
+\moderncvcolor{blue}    % Header color
+
+% --- START OF PREAMBLE ---
+\usepackage{fontspec}
+% Use babel with the English option.
+\usepackage[english]{babel} 
+
+% Use Noto Sans as the main font
+\babelfont{rm}{Noto Sans}
+
+% Geometry settings maintained for single-page layout
+\usepackage[scale=0.75]{geometry}
+% --- END OF PREAMBLE ---
+
+% Hyperref package for links (must be the last loaded)
+\usepackage{hyperref}
+
+% Personal Information (taken from French version)
+\name{Lukman}{Uddin}
+\address{451, colombieres}{Saint jeoire, Code Postal 74300}
+\mobile{+33758523374}
+\email{lukmansyl@yahoo.com}
+\social[linkedin]{www.linkedin.com/in/lukman-uddin-143445131}
+
+% Begin document
+\begin{document}
+
+% Create the header
+\makecvtitle
+
+% --- PROFESSIONAL PROFILE ---
+\section{Professional Profile}
+\cvitem{}{**Data Analysis and Administrative Versatility.** A professional with a background in sociology and data analysis, expert in large-scale data collection (national censuses). Possesses proven experience in administrative office management and has successfully transitioned to freelance digital marketing (SEO).}
+
+% --- PROFESSIONAL EXPERIENCE ---
+\section{Professional Experience}
+
+\cventry{2022 -- Present}{Freelance Consultant in Digital Marketing / SEO}{}{Online}{}{
+  \begin{itemize}
+    \item Developed and implemented **Search Engine Optimization (SEO) strategies** to enhance clients' online visibility.
+    \item Conducted website audits, created optimized content, and performed competitive analysis.
+  \end{itemize}
+}
+
+\cventry{Nov. 2016 -- Aug. 2022}{Data Entry Operator and Office Assistant}{Department of Statistics}{National Household Database Project (NHDB)}{}{
+  \begin{itemize}
+    \item **National Census Coordination**: Served as Zonal Officer for Population, Economic, and Agricultural censuses, managing on-the-ground data collection.
+    \item **Administrative Management \& Data Entry**: Managed daily office administration and ensured the accurate entry and verification of large volumes of data.
+  \end{itemize}
+}
+
+\cventry{Unspecified Period}{Senior Reporter (Part-Time)}{Shabupratnhto Newspaper}{}{}{
+  \begin{itemize}
+    \item Wrote articles, reports, and conducted interviews, ensuring comprehensive coverage of current events as a senior reporter.
+  \end{itemize}
+}
+
+% --- EDUCATION ---
+\section{Education}
+\cventry{2015 -- 2016}{Master's Degree in Sociology}{National University}{}{}{Degree Obtained}
+\cventry{2011 -- 2015}{Bachelor's Degree in Sociology}{National University}{}{}{Degree Obtained}
+
+% --- SKILLS AND LANGUAGES ---
+\section{Skills and Languages}
+\cvitem{Areas of Expertise}{Census Data Analysis, Office Administration, SEO/Digital Marketing, Journalistic Writing.}
+\cvitem{IT Tools}{Microsoft Office (Word, Excel, PowerPoint), Data Entry Tools, SEO Platforms and Tools.}
+\cvitem{Languages}{**Bengali** (Native), **English** (Professional Working Proficiency), **French** (Conversational), **Hindi** (Basic Proficiency).}
+
+\end{document}
